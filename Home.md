@@ -5,8 +5,7 @@ The Wiki is currently in construction - do check back at a later time for more e
 We will be posting setup guides and other goodies here!  
 
 ### Milestones:
-- [x] Create Working Prototype - *Milestone for PREVIEW phase*
-- [x] Complete Initial Tests - *Milestone for RELEASE CANDIDATE 1 phase*
+- [x] Create Working Prototype - *Milestone for RELEASE CANDIDATE 1 phase*
 - [ ] Complete Unit Testing - *Milestone for RELEASE CANDIDATE 2 phase*
 - [ ] Complete Documentation - *Milestone for RELEASE phase*
 
