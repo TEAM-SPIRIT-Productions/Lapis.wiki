@@ -14,4 +14,4 @@ Discord Bot Setup
   - If you configure `ADD_ROLE` to true, you HAVE to fill out `ROLE_TO_ADD` which is the role id.
 
 ## Third Step (Run)
-  - Launch the start.bat and select the Global or Venv depending on how you set up python!
+  - Launch the `start.bat` and select the Global or Venv depending on how you set up python!
