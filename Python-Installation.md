@@ -11,8 +11,7 @@
 
 To check that you've installed it properly, you can open a shell (either CMD or PowerShell on Windows) and type in: `python --version`  
 It should return you the Python version, like so:  
-![PythonVer](https://i.imgur.com/DoOP9qN.png)  
-*ignore my Python version - I have my system set up differently*
+![PythonVer](https://media.discordapp.net/attachments/631249406775132182/796952987179679754/e20f510ed0655a2b64e6f5f227364ada.png)  
 
 ## 3. Set up the enviroment
 ### Option 1: Global Environment (NOT RECOMMENDED)
