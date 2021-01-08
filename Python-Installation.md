@@ -3,11 +3,11 @@
 - Get the [Python 3.6.8 Installer](https://www.python.org/ftp/python/3.6.8/python-3.6.8-amd64.exe) from the official site, and install it.  
   - *see [here](https://www.python.org/downloads/release/python-368/) if you're not on 64-bit Windows*  
 
-- Alternatively if you're using **Chocolatey**, just do `choco install python --version=3.6.8.20200110`  
+- Alternatively if you're using [**Chocolatey**](https://chocolatey.org/install), just do `choco install python --version=3.6.8.20200110`  
 
 ## 2. Run the installer
 - Make sure you select `Add to Path` on installation process.  
-  - *see [here(broken link)]() on how to fix, if you missed that step*
+  - *see [here](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/How-To-Add-Python-To-Path) on how to fix, if you missed that step*
 
 To check that you've installed it properly, you can open a shell (either CMD or PowerShell on Windows) and type in: `python --version`  
 It should return you the Python version, like so:  
