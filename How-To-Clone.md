@@ -11,8 +11,10 @@
 #### Option A: GitHub Desktop Route (GUI)  
   - Make sure you have GitHub Desktop installed
   - In the toolbar, click `File` -> `Clone repository...`
-    - Alternatively use the keyboard shortcut **Ctrl+Shift+O**
-  - Click on the **URL** tab, and paste in `https://github.com/TEAM-SPIRIT-Productions/Lapis`
+    - Alternatively use the keyboard shortcut **Ctrl+Shift+O**  
+![GHDtab](https://i.imgur.com/V2pdVgn.png)
+  - Click on the **URL** tab, and paste in `https://github.com/TEAM-SPIRIT-Productions/Lapis`  
+![GHDclone](https://i.imgur.com/s3gho2c.png)
   - Set the **Local path** as the folder where you want the bot source code to be stored
   - Click **Clone**
 
@@ -20,7 +22,9 @@
   - Make sure you have Sourcetree installed
   - In the toolbar, click `File` -> `Clone/New...`
     - Alternatively use the keyboard shortcut **Ctrl+N**
+![STtab](https://i.imgur.com/4mPrguo.png)
   - In the **Source Path/URL** field, paste in `https://github.com/TEAM-SPIRIT-Productions/Lapis`
+1[STclone](https://i.imgur.com/wfRvTSc.png)
   - In the **Destination Path** field, select the folder where you want the bot source code to be stored
   - Click **Clone**
 
@@ -34,3 +38,4 @@
     - HTTPS: `git clone https://github.com/TEAM-SPIRIT-Productions/Lapis`
     - SSH: `git clone git@github.com:TEAM-SPIRIT-Productions/Lapis.git`
     - GitHub CLI: `gh repo clone TEAM-SPIRIT-Productions/Lapis`
+![CLIclone](https://i.imgur.com/7TbzgtK.png)
