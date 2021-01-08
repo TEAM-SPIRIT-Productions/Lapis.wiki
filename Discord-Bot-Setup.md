@@ -1,6 +1,3 @@
-Discord Bot Setup
-
---migrated to setup guide; this section will be used for setting up the bot on the developer portal
 #### Creating a New Discord Application/Bot:  
   - Visit the [Discord Developer Portal](https://discord.com/developers/applications)
     - Login (if applicable)  
@@ -15,3 +12,10 @@ Discord Bot Setup
 ![token](https://i.imgur.com/B77Qwrg.png)
     - Note: Scroll down to `SERVER MEMBER INTENTS` and enable it for the bot to access role adding feature!  
 ![intents](https://i.imgur.com/tKWS2ky.png)
+
+#### Adding Bot To Server
+1. Go to the OAuth2 tab in the left side panel
+2. Check `bot` under **SCOPES**
+3. Select the desired bot permissions under **BOT PERMISSIONS**
+4. Click on the **COPY** button under **SCOPES**  
+![Add bot](https://i.imgur.com/5Gt6RPF.png)
