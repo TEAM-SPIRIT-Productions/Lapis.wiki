@@ -6,7 +6,7 @@ PLACEHOLDER PAGE
 
 ## GENERAL FLOW  
 1. Clone the repository
-
+  - See [here](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/How-To-Clone) for instructions
 2. Set up `venv`
   - Refer to [this section of the Python installation guide](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/Python-Installation#option-2-virtual-environment)
 3. Install dependencies
