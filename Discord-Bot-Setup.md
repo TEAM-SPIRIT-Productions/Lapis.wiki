@@ -18,4 +18,7 @@
 2. Check `bot` under **SCOPES**
 3. Select the desired bot permissions under **BOT PERMISSIONS**
 4. Click on the **COPY** button under **SCOPES**  
-![Add bot](https://i.imgur.com/5Gt6RPF.png)
+![generatelink](https://i.imgur.com/5Gt6RPF.png)
+5. Paste the copied link into your browser
+6. Select the server to add it to  
+![addbot](https://i.imgur.com/NeuTSh7.png)
