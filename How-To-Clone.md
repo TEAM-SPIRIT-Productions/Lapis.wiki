@@ -21,10 +21,10 @@
 #### Option B: Sourcetree Route (GUI)  
   - Make sure you have Sourcetree installed
   - In the toolbar, click `File` -> `Clone/New...`
-    - Alternatively use the keyboard shortcut **Ctrl+N**
+    - Alternatively use the keyboard shortcut **Ctrl+N**  
 ![STtab](https://i.imgur.com/4mPrguo.png)
-  - In the **Source Path/URL** field, paste in `https://github.com/TEAM-SPIRIT-Productions/Lapis`
-1[STclone](https://i.imgur.com/wfRvTSc.png)
+  - In the **Source Path/URL** field, paste in `https://github.com/TEAM-SPIRIT-Productions/Lapis`  
+![STclone](https://i.imgur.com/wfRvTSc.png)
   - In the **Destination Path** field, select the folder where you want the bot source code to be stored
   - Click **Clone**
 
@@ -37,5 +37,5 @@
   - Clone the repository
     - HTTPS: `git clone https://github.com/TEAM-SPIRIT-Productions/Lapis`
     - SSH: `git clone git@github.com:TEAM-SPIRIT-Productions/Lapis.git`
-    - GitHub CLI: `gh repo clone TEAM-SPIRIT-Productions/Lapis`
+    - GitHub CLI: `gh repo clone TEAM-SPIRIT-Productions/Lapis`  
 ![CLIclone](https://i.imgur.com/7TbzgtK.png)
