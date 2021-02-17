@@ -6,7 +6,9 @@
 1. Clone the repository
     - See [here](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/How-To-Clone) for instructions
 2. Set up `venv`
-    - Refer to [this section of the Python installation guide](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/Python-Installation#option-2-virtual-environment)
+    - Option 1: Run `setup.bat`
+      - *Note: This script assumes the `Python` command is associated with Python 3.6+, and not Python 2*
+    - Option 2: Refer to [this section of the Python installation guide](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/Python-Installation#option-2-virtual-environment)
 3. Install dependencies
     - See above if you're using `venv`
     - Else, see [this section](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/Python-Installation#option-1-global-environment-not-recommended)
