@@ -1,9 +1,10 @@
 # How to install python
 ## 1. Download the installer
-- Get the [Python 3.6.8 Installer](https://www.python.org/ftp/python/3.6.8/python-3.6.8-amd64.exe) from the official site, and install it.  
-  - *see [here](https://www.python.org/downloads/release/python-368/) if you're not on 64-bit Windows*  
+- Get the [Python 3.10.6 Installer](https://www.python.org/ftp/python/3.10.6/python-3.10.6-amd64.exe) from the official site, and install it.  
+  - *see [here](https://www.python.org/downloads/release/python-3106/) if you're not on 64-bit Windows*  
+  - You may use any version 3.7 or higher
 
-- Alternatively if you're using [**Chocolatey**](https://chocolatey.org/install), just do `choco install python --version=3.6.8.20200110`  
+- Alternatively if you're using [**Chocolatey**](https://chocolatey.org/install), just do `choco install python`  
 
 ## 2. Run the installer
 - Make sure you select `Add to Path` on installation process.  
