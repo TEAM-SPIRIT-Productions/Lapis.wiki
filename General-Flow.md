@@ -1,5 +1,5 @@
 ## LIST OF TOOLS REQUIRED  
-- Python 3.6 - see [here](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/Python-Installation) for installation guide
+- Python 3.7 or higher - see [here](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/Python-Installation) for installation guide
 - GitHub Desktop (& alternatives & install guide)
 
 ## GENERAL FLOW  
@@ -7,7 +7,7 @@
     - See [here](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/How-To-Clone) for instructions
 2. Set up `venv`
     - Option 1: Run `setup.bat`
-      - *Note: This script assumes the `Python` command is associated with Python 3.6+, and not Python 2*
+      - *Note: This script assumes the `Python` command is associated with Python 3.7+, and not Python 2*
     - Option 2: Refer to [this section of the Python installation guide](https://github.com/TEAM-SPIRIT-Productions/Lapis/wiki/Python-Installation#option-2-virtual-environment)
 3. Install dependencies
     - See above if you're using `venv`
